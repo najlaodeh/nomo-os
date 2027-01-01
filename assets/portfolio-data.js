@@ -90,7 +90,7 @@
 window.NOMO_DATA = {
   "meta": {
     "osName": { "ar": "NOMO OS", "en": "NOMO OS" },
-    "osVersion": "1.1",
+    "osVersion": "1.2",
     "name": { "ar": "نجلاء عودة", "en": "Najla Odeh" },
     "role": {
       "ar": "رئيسة قسم المكتبة الإلكترونية · باحثة في علم الحاسوب",
